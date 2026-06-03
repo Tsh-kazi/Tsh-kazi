@@ -1,4 +1,4 @@
-# H.E. Tshibaza Kazi Christian
+# Tshibaza Kazi Christian
 
 ### Systems Specialist & Network Infrastructure Administrator
 
